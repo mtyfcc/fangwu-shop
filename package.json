@@ -1,0 +1,31 @@
+{
+  "name": "fangwu",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k \"nodemon --watch server -e mjs server/app.mjs\" \"vite\"",
+    "build": "tsc --noEmit && vite build",
+    "build:demo": "tsc --noEmit && vite build --mode demo --base ./ --outDir demo-dist",
+    "test": "node --test test/*.mjs",
+    "start": "node server/app.mjs"
+  },
+  "dependencies": {
+    "alipay-sdk": "^4.14.0",
+    "express": "^5.1.0",
+    "lucide-react": "^0.545.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^5.0.4",
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.10",
+    "playwright": "1.56.1",
+    "prettier": "^3.6.2",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.7"
+  }
+}
